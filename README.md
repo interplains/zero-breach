@@ -288,6 +288,12 @@ They are exported to [`dist/`](dist/) in several formats:
 Regenerate the exports with `python build/emit_stix.py`, `build/emit_misp.py` and
 `build/emit_denylist.py`.
 
+Generate the four DNS/ad-block list formats from the bundled indicators.
+
+Run it now, within your browser:
+
+[![Run now](https://env.now/badges/run-now.svg)](https://env.now/bash+python/gh/interplains/zero-breach?entrypoint=build/emit_denylist.py)
+
 **Correction for existing STIX users:** the legitimate driver hash
 `6a4875ae86131a594019dec4abd46ac6ba47e57a88287b814d07d929858fe3e5`
 is excluded from active STIX indicators. If you imported an earlier feed, process
